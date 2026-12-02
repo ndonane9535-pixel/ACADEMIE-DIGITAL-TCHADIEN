@@ -1,0 +1,4 @@
+<?php require 'lib.php';top('Formations');
+echo '<div class="hero"><h2>Nos formations</h2><p>Apprenez à votre rythme, payez par Airtel Money ou Moov Money, recevez votre certificat.</p></div><div class="grid">';
+foreach(db()->query('SELECT * FROM courses WHERE actif=1 ORDER BY id') as $c)echo '<div class="card" style="margin:0"><h3>'.h($c['titre']).'</h3><div class="price">'.number_format($c['prix'],0,',',' ').' FCFA</div><p><a class="btn" href="espace.php">S’inscrire</a> <a href="'.h(wa(WA_NUM,'Bonjour, je veux des informations sur la formation « '.$c['titre'].' ».')).'">Poser une question</a></p></div>';
+echo '</div><div class="card" style="margin-top:16px"><h3>Comment ça marche ?</h3><ol><li>Créez votre compte.</li><li>Choisissez une formation dans « Mon espace » et payez par mobile money.</li><li>Saisissez la référence reçue par SMS.</li><li>Après validation, la formation est activée et vous recevez votre certificat à la fin.</li></ol></div>';bottom();

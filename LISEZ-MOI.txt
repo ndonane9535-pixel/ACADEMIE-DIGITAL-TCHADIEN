@@ -1,0 +1,12 @@
+ACADEMIE DIGITALE TCHADIENNE — PACK DE COURS
+
+Contenu :
+- index.html : version du site avec bouton de téléchargement PDF dans la fiche de chaque formation.
+- supports/ : 12 supports PDF, un par domaine.
+
+Mise en ligne :
+1. Remplacez l'ancien fichier HTML par index.html (ou renommez index.html en index.html selon votre hébergeur).
+2. Téléversez le dossier supports/ à côté de index.html, sans changer les noms des fichiers.
+3. Vérifiez chaque fiche de formation et le téléchargement PDF après publication.
+
+Important : les supports sont des cours introductifs structurés. Les domaines réglementés ou à risque nécessitent validation par des professionnels compétents. Les modules peuvent être enrichis ensuite avec vos propres vidéos, exercices corrigés et évaluations.
